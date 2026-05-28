@@ -82,7 +82,7 @@
     "mocha-as-promised": "~2.0.0",
     "chai-as-promised": "~4.1.0",
     "chai-things": "^0.2.0",
-    "tmp": "0.0.23",
+    "tmp": "0.2.6",
     "node-inspector": "~0.7.2",
     "fixture-stdout": "^0.2.1"
   }
